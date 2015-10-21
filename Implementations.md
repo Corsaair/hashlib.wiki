@@ -67,3 +67,11 @@ Cyclic redundancy checks
 | crc32_q           | 32bits      | big        | CRC-32Q        |
 | jamcrc            | 32bits      | little     | JAMCRC         |
 | xfer              | 32bits      | big        | XFER           |
+
+notes:
+- based on [Catalogue of parametrised CRC algorithms](http://reveng.sourceforge.net/crc-catalogue/all.htm)
+- implemented only 8, 16 and 32bits and discarded others  
+  or any CRC generating more than 32bits hash
+- big endian means Msbit-first (Most significant bit first)
+- little endian means Lsbit-first (Least significant bit first)
+- see Wikipedia [Computation of CRC - Bit ordering (endianness)](http://en.wikipedia.org/wiki/Computation_of_cyclic_redundancy_checks#Bit_ordering_.28endianness.29) 
