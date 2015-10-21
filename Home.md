@@ -20,6 +20,7 @@ TODO
 
 [list of every hash functions implemented in the hash library](Implementations)
 
+[doc from old google code page](https://code.google.com/p/maashaack/wiki/core_hash)
 
 Resources
 ---------
