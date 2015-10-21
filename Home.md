@@ -1,5 +1,21 @@
 Welcome to the hashlib wiki!
 
+Why
+---
+
+For a small project I needed a small hash function (eg. not some kind of monster like SHA-256),
+first I used `HashUtil` from the Flex SDK and then realised the output was not correct, so I searched, tested and ahem got carried away :p.
+
+More importantly, I find myself reimplementing stuff in ActionScript 3.0 and I needed correct hash functions, for example: I want the same result that `java.util.zip.CRC32` generates in Java, not an equivalent, the same; and then you realise you have 36x different implementations of CRC-32.
+
+For ex: [Which CRC-32 algorithm is used in the Java CRC-32 class ?](http://stackoverflow.com/questions/9004016/crc-32-implementation-in-java-util-zip-crc32).
+
+Documentation
+-------------
+
+TODO
+
+[list of every hash functions implemented in the hash library](Implementations)
 
 
 Resources
