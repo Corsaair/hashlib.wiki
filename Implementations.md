@@ -1,3 +1,7 @@
+Here you will find the list of every hash functions implemented in the **hash** library.
+
+If you're looking for cryptographic hash functions go to the project [cryptolib](https://github.com/Corsaair/cryptolib) (package **crypto.hash**).
+
 Non-cryptographic hash functions
 --------------------------------
 
@@ -14,6 +18,12 @@ Non-cryptographic hash functions
 | pjw  | 32bits      | Peter J. Weinberger hash function |
 | rs   | 32bits      | Robert Sedgwicks hash function |
 | sdbm | 32bits      | open source SDBM project hash function |
+
+notes:
+- based on [General Purpose Hash Function Algorithms](http://www.partow.net/programming/hashfunctions/)
+- tested against C implementations and results
+- the helper [mx.utils.HashUtil](https://github.com/apache/flex-sdk/blob/master/frameworks/projects/rpc/src/mx/utils/HashUtil.as) provide faulty implementations
+
 
 Non-cryptographic checksum functions
 ------------------------------------
