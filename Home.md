@@ -10,6 +10,9 @@ More importantly, I find myself reimplementing stuff in ActionScript 3.0 and I n
 
 For ex: [Which CRC-32 algorithm is used in the Java CRC-32 class ?](http://stackoverflow.com/questions/9004016/crc-32-implementation-in-java-util-zip-crc32).
 
+Anyway, it's because of details like this that I need so many different implementations.
+
+
 Documentation
 -------------
 
